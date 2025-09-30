@@ -1,0 +1,26 @@
+.navbar{
+    
+    justify-content: center;
+    background-color: aqua;
+    margin-bottom: 60px;
+    padding: 20px;
+    border-radius: 20px;
+
+}
+.menu{
+display: flex;
+gap: 20px;
+justify-content: center;
+}
+.menu a{
+    position: relative;
+    display: flex;
+    text-align: left;
+    text-decoration: none; 
+}
+#aboutme.container{
+    background-color: brown;
+    border-radius: 5px;
+    transition: 1s;
+    
+}

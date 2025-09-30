@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuyishimire Jean Claude | Portfolio</title>
+  <style>
+    /* Reset & Global Styles */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #0077cc;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .logo {
+      color: white;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: white;
+    }
+    .hero img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      color: #0077cc;
+    }
+    .hero p {
+      margin-top: 10px;
+      font-size: 1rem;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #0077cc;
+    }
+    section p {
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0077cc;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Responsiveness */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        background: #005fa3;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        display: none;
+      }
+      nav ul.show {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+        cursor: pointer;
+        color: white;
+        font-size: 1.5rem;
+      }
+    }
+    @media (min-width: 769px) {
+      .menu-toggle { display: none; }
+    }
+  </style>
+  <script>
+    // Toggle Menu for Mobile
+    function toggleMenu() {
+      document.querySelector("nav ul").classList.toggle("show");
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Tuyishimire Jean Claude</div>
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#contact">Contact Me</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#login">Login</a></li>
+      <li><a href="#signup">Sign Up</a></li>
+      <li><a href="#blog">Blog</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <img src="./image/jcl. (Copy).jpg" alt="Tuyishimire Jean Claude">
+    <h1>Hello, I'm Tuyishimire Jean Claude</h1>
+    <p>A Web Developer passionate about creating responsive and modern websites.</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate developer with skills in HTML, CSS, and figma. I enjoy building clean and responsive websites.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: tuyishimireclaude61@gmail.com | Phone: +250 790832144</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Services</h2>
+    <p>I provide web development, design, and consultancy services.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>HTML, CSS, FIGMA, Responsive Design, Git & GitHub</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="project">
+    <h2>Projects</h2>
+    <p>Portfolio projects will be displayed here.</p>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <h2>Blog</h2>
+    <p>Latest blog posts will be displayed here.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Tuyishimire Jean Claude. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
